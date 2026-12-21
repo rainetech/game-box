@@ -21,6 +21,6 @@ After that it works with no internet, full screen, from its own icon.
 
 Hold the "Grown-ups" button on the home screen to switch sound or the talking voice off, to require a hold on the home button, or to add the children's names to the title. Names and settings are saved on the device only.
 
-The games talk with a recorded natural voice (`voice-1.bin`, about 8 MB, with its index in `voice-1.json`). If that file is not there, they fall back to the device's own voice.
+The games talk with a recorded natural voice (`voice-2.bin`, about 8 MB, with its index in `voice-2.json`). If that file is not there, they fall back to the device's own voice.
 
 Everything else is in `index.html`. `sw.js` keeps a copy of the page and the voice on the device for offline use.

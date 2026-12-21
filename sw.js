@@ -1,7 +1,7 @@
 // Keeps the Game Box working with no internet once it has been opened.
 // The page: shows the saved copy straight away and quietly fetches a newer one for next time when online.
 // The recorded voice file: fetched once and kept.
-const CACHE = 'gamebox-v2', VOICE = ['voice-1.json', 'voice-1.bin'];
+const CACHE = 'gamebox-v3', VOICE = ['voice-2.json', 'voice-2.bin'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'index.html']).then(() => c.addAll(VOICE).catch(() => {}))).then(() => self.skipWaiting()));
 });
